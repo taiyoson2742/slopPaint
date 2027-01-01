@@ -1,6 +1,7 @@
-# Markup Paint
+# SlopPaint
 
-A small native Linux desktop app for drawing on image files. It is built with Python and GTK 4; it is not a browser app.
+A small native Linux desktop app for drawing on image files. It is built with Python and GTK 4. It is 100% slopped by codex. 
+
 
 ## Install and run
 
@@ -14,7 +15,7 @@ chmod +x markup-paint.py
 ./markup-paint.py
 ```
 
-Replace `YOUR-NAME/markup-paint` with the GitHub repository URL after publishing this folder. On other Linux distributions, install Python 3, PyGObject, GTK 4, and GdkPixbuf using the distribution package manager.
+On other Linux distributions, install Python 3, PyGObject, GTK 4, and GdkPixbuf using the distribution package manager.
 
 ## Use
 
