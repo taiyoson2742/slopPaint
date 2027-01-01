@@ -9,8 +9,8 @@ On Debian or Ubuntu:
 
 ```sh
 sudo apt install python3 python3-gi gir1.2-gtk-4.0
-git clone https://github.com/YOUR-NAME/markup-paint.git
-cd markup-paint
+git clone https://github.com//slopPaint.git
+cd slopPaint
 chmod +x markup-paint.py
 ./markup-paint.py
 ```
